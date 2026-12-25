@@ -13861,7 +13861,7 @@
     codeScrollTarget = 0;
     codeLinesEl.innerHTML = "";
     codeLinesEl.style.transform = "translate3d(0,0,0)";
-    codeFileEl.textContent = "";
+    // codeFileEl.textContent = "";  // 固定为 Christmas-tree-v1.0，不再清空
   }
   function updateCode(dt2) {
     if (!CODE_LINES.length) return;
@@ -13900,7 +13900,7 @@
       codeTx = made.tx;
       codeCount = -1;
       codeCur = lo2;
-      if (!rec2.hdr) codeFileEl.textContent = rec2.file;
+      // if (!rec2.hdr) codeFileEl.textContent = rec2.file;  // 固定为 Christmas-tree-v1.0，不再随代码滚动切换
       trimCodeDom();
       codeScrollTarget = Math.max(0, codeLi.offsetTop - codeViewportEl.clientHeight * 0.66);
     }
