@@ -242,9 +242,9 @@ body.dragging #scene { cursor: grabbing; }
   position: fixed;
   right: calc(clamp(20px, 5.2vw, 82px) + var(--safe-r));
   top: 50%;
-  transform: translateY(-38%);
+  transform: translateY(-38%) translateX(clamp(20px, 7vw, 120px));
   z-index: 5;
-  width: min(320px, 34vw);
+  width: min(460px, 50vw);
   pointer-events: none;
   text-shadow: 0 0 18px rgba(2, 10, 20, 0.95), 0 1px 2px rgba(0, 0, 0, 0.8);
 }
@@ -310,7 +310,7 @@ body.dragging #scene { cursor: grabbing; }
   color: #f4fbff;
 }
 .wish p { margin: 0 0 10px; font-size: clamp(13px, 1.02vw, 15.5px); color: var(--ink-soft); letter-spacing: 0.1em; }
-.wish .line { display: block; opacity: 0; transform: translateY(14px); }
+.wish .line { display: block; opacity: 0; transform: translateY(14px); white-space: nowrap; }
 .wish .hl { color: #ff5555; text-shadow: 0 0 16px rgba(255, 70, 70, 0.55), 0 1px 2px rgba(0, 0, 0, 0.8); }
 .wish.lit h2 { animation: lineIn 900ms var(--ease-out) forwards; }
 .wish.lit .line {
@@ -472,7 +472,7 @@ body[data-theme="galaxy"] .seg[aria-pressed="true"] {
 
 
 .code-panel.hidden { opacity: 0; transform: translateY(-10px); pointer-events: none; }
-.wish.hidden { opacity: 0; transform: translateY(-38%) translateX(20px); }
+.wish.hidden { opacity: 0; transform: translateY(-38%) translateX(calc(20px + clamp(20px, 7vw, 120px))); }
 
 /* ---------- 响应式 ---------- */
 @media (max-width: 900px) {
